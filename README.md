@@ -1,2 +1,2 @@
-# Calculadora
-Calculadora basica usando HTML CSS y JavaScript
+# Calculator
+Basic Calculator using HTML CSS and JavaScript
