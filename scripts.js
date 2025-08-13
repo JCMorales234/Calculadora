@@ -82,5 +82,12 @@ buttons.forEach((button) => {
     if  (result != null){
       screen.innerText = result
     }
+
+    if(screen.innerText === "NaN"){
+      alert("Sucedio un error");
+      screen.innerText = 0;
+    }
+
+   
   });
 });

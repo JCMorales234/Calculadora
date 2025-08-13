@@ -78,3 +78,9 @@ footer {
   font-size: 1em;
   font-weight: 400;
 }
+
+.grid-item:hover{
+  background-color: whitesmoke;
+  color: black;
+  cursor: pointer;
+}
